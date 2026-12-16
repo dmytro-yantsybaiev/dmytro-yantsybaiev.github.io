@@ -8,7 +8,7 @@ permalink: /diff/pl/terms/
 
 # Diff: Merge Request Review — Warunki korzystania
 
-**Data wejścia w życie:** 10 października 2026 r.
+**Data wejścia w życie:** 16 grudnia 2026 r.
 
 Niniejsze Warunki korzystania („Warunki”) stanowią umowę między Tobą a przedsiębiorcą Dmytro Yantsybaiev, twórcą oprogramowania prowadzącym działalność w Krakowie (Polska), który udostępnia aplikację na iOS **Diff: Merge Request Review** („Aplikacja”), klienta merge requestów współpracującego z GitLab™; o sobie piszę w pierwszej osobie („ja”). Instalując Aplikację lub korzystając z niej, akceptujesz niniejsze Warunki. Jeśli ich nie akceptujesz, nie korzystaj z Aplikacji.
 
@@ -30,7 +30,7 @@ Korzystanie z samego GitLab, czy to z gitlab.com, czy z instancji hostowanej sam
 
 ## 3. Twoje konto GitLab i dane logowania
 
-Aby korzystać z Aplikacji, logujesz się na serwerze GitLab za pomocą utworzonego przez siebie osobistego tokenu dostępu (personal access token) albo przez OAuth. W obu przypadkach Aplikacja potrzebuje zakresu `api` w GitLab, który pozwala zatwierdzać, scalać, komentować i uruchamiać pipeline’y.
+Aby korzystać z Aplikacji, logujesz się na serwerze GitLab za pomocą utworzonego przez siebie osobistego tokenu dostępu (personal access token) albo przez OAuth. To, co Aplikacja może zrobić na tym serwerze, zależy od dostępu, którego jej udzielisz.
 
 Musisz osiągnąć wiek, w którym zgodnie z prawem miejsca Twojego zamieszkania możesz zawrzeć wiążącą umowę, albo mieć zgodę rodzica lub opiekuna. Odpowiadasz za bezpieczeństwo swojego tokenu i urządzenia oraz za to, by korzystanie z instancji GitLab, z którą się łączysz, było dozwolone przez jej zasady oraz zasady Twojego pracodawcy lub organizacji. W każdej chwili możesz cofnąć Aplikacji dostęp, unieważniając token lub cofając autoryzację aplikacji w GitLab. Sposób przechowywania i wykorzystywania danych logowania opisuje Polityka prywatności.
 

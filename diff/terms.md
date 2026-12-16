@@ -7,7 +7,7 @@ permalink: /diff/terms/
 
 # Diff: Merge Request Review — Terms of Use
 
-**Effective date:** 10 October 2026
+**Effective date:** 16 December 2026
 
 These Terms of Use ("Terms") are the agreement between you and Dmytro Yantsybaiev, a software developer based in Kraków, Poland, who, as a trader ("I", "me"), publishes the iOS application **Diff: Merge Request Review** ("the App"), a merge request client that works with GitLab™. By installing or using the App you agree to these Terms. If you do not agree, do not use the App.
 
@@ -29,7 +29,7 @@ Your use of GitLab itself, whether gitlab.com or a self-managed instance, is gov
 
 ## 3. Your GitLab account and credentials
 
-To use the App you sign in to a GitLab server with a personal access token that you create, or with OAuth. Either way the App needs GitLab's `api` scope, which is what allows approving, merging, commenting and running pipelines.
+To use the App you sign in to a GitLab server with a personal access token that you create, or with OAuth. What the App can do on that server depends on the access you give it.
 
 You must be old enough to enter a binding contract where you live, or have your parent's or guardian's consent. You are responsible for keeping your token and your device secure, and for making sure you are allowed to use the GitLab instance you connect to under its rules and any policies of your employer or organisation. You can withdraw the App's access at any time by revoking the token or the authorised application in GitLab. The Privacy Policy describes how the App stores and uses your credentials.
 
